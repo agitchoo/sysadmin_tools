@@ -1,0 +1,13 @@
+# Ignore a specific file
+#.env
+
+# Ignore an entire directory (trailing slash)
+#node_modules/
+#build/
+
+# Ignore all files with a specific extension (wildcard)
+*.log
+*.tmp
+
+# Exception: do NOT ignore this specific log file
+$!important.log
